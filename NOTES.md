@@ -1,10 +1,8 @@
-Morse Code 1.0.0 — first release
+Morse Code 1.0.1
 
-- Send by torch, tone, vibration and full-screen flash, in any mix, with a live animated lamp and dot-and-dash timeline.
-- Read Morse from flashing light (camera), sound (microphone) or an audio or video file, with every letter coloured by how sure the app is and a best guess across repeats.
-- SOS beacon: hold the button, or use the Quick Settings tile or home-screen widget (3-second countdown). Keeps going with the screen off.
-- Learn: Koch course, copy words, quick-fire drill, sending practice, on-screen straight key and iambic paddles, streaks and per-letter accuracy.
-- Reference: every code, an animated Morse tree, Q-codes and abbreviations.
-- Optional AES-256 password encryption sent as letters and figures, with automatic repair of one misread letter.
-- Export as video, sound or text. Encrypted history with stars and auto-delete.
-- No internet permission. No adverts, no tracking. Android 10 or later.
+- Much more accurate reading of Morse by sound: a new matched filter follows the sender's speed, so weak and noisy signals are read cleanly from 5 to 40 WPM. Fading signals, a second tone nearby and slow learner spacing are all handled, and the first letter is no longer lost.
+- Reading by light uses 60 frames a second on phones that support it, so faster flashing can be read, and the search box now matches exactly what you see on screen.
+- Encrypted messages repair a missed or extra letter as well as a misread one.
+- Video export rebuilt so picture and tone always stay in step; long messages no longer run out of memory.
+- Fixed a crash when sending on Android 10 and 11.
+- Copy practice marks you fairly when you miss a letter; screen readers get a direct SOS action; voiced kana and accented letters are sent correctly; ---- reads as CH and ...-. as VE.
