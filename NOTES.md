@@ -1,7 +1,6 @@
-Morse Code 1.0.5
+Morse Code 1.0.6
 
-New
-- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Morse Code follows your phone's language, or pick one in Settings > Language.
+Fixed
+- Export: with your phone on its side, Share and Save now come into view once the file is made. Before, they were out of reach below the window.
 
 Nothing else has changed. Install over your current Morse Code to keep everything.
